@@ -72,11 +72,11 @@ function Homepage() {
         {/* overlay */}
         <div className="absolute inset-0 z-0 bg-blue-950/65"></div>
         
-        <h1 className="relative z-10 max-w-auto leading-11 text-center text-5xl font-bold text-green-300 sm:text-sm md:text-4xl">
+        <h1 className="relative z-10 max-w-auto leading-11 text-center text-5xl font-jakarta font-bold text-green-300 sm:text-sm md:text-4xl">
           MEMBANGUN KEPASTIAN MEWUJUDKAN PEMBANGUNAN BERKUALITAS
         </h1> 
         
-        <p className="relative z-10 mt-10 mr-3 ml-3 max-w-3xl leading-8 text-center md:text-lg sm:text-xs font-semibold text-green-400">Kami menghadirkan layanan konsultasi 
+        <p className="relative z-10 mt-10 mr-3 ml-3 max-w-3xl leading-8 text-center md:text-lg sm:text-xs font-poppins font-semibold text-green-400">Kami menghadirkan layanan konsultasi 
           terpadu di bidang Arsitektur, Struktur, MEP, serta pengurusan perizinan untuk mendukung pembangunan fasilitas industri yang optimal dan sesuai regulasi.
         </p>
         
@@ -102,14 +102,14 @@ function Homepage() {
             <h2 className="mt-2 mb-6 text-center text-3xl font-bold leading-tight text-black sm:text-4xl md:mt-4 md:mb-8 md:text-5xl">
               TENTANG KAMI
             </h2>
-            <p className="mt-4 mb-8 text-justify text-sm leading-7 text-gray-700 sm:text-base sm:leading-7 md:mb-12">
+            <p className="mt-4 mb-8 text-justify text-sm leading-7 text-gray-700 font-poppins sm:text-base sm:leading-7 md:mb-12">
               <strong>PT.CONSULINDO INTI PRIMA</strong> adalah perusahaan konsultan perencana bangunan gedung, berdiri sejak tanggal 9 september tahun 2020 di Kota Cilegon Banten. 
             Awal mula kegiatan PT. Consulindo Inti Prima meliputi perencanaan bangunan gedung Hunian, Komersial dan Industri yang mencakup Arsitektur, Struktur, MEP dan Fire Protection System. 
             Seiring perkembangan usaha dan kegiatan saat ini PT. Consulindo Inti Prima menambah kegiatan usahanya dalam bidang Konsultan Pengkaji Teknis dalam hal pemenuhan perizinan dasar yang meliputi 
             izin Pemanfaatan Ruang (PKKPR), izin Lingkungan (AMDAL & UKL/UPL), Persetujuan Bangunan Gedung (PBG) dan Kelaikan Fungsi Bangunan (SLF).
             </p>
             
-            <p className="text-justify mt-4 text-sm leading-7 text-gray-700 sm:text-base sm:leading-7 md:mb-12">Kegiatan ini melengkapi kompetensi Consulindo Inti Prima sebagai konsultan perencanaan secara Holistik (kepatuhan terhadap regulasi dan implementasi Teknis).
+            <p className="text-justify mt-4 text-sm leading-7 text-gray-700 font-poppins sm:text-base sm:leading-7 md:mb-12">Kegiatan ini melengkapi kompetensi Consulindo Inti Prima sebagai konsultan perencanaan secara Holistik (kepatuhan terhadap regulasi dan implementasi Teknis).
                 Dengan  berbekal  pengalaman,  Integritas,  komitmen  dan
                 kompetensi yang cukup, kami berkeyakinan akan dapat membantu menyelesaikan problematika dan kebutuhan pelaku industri terkait perencanaan dan implementasi teknis dan kepatuhan terhadap regulasi.</p>
           </div>
@@ -177,7 +177,7 @@ function Homepage() {
             VISI
           </h2>
           <div className="mx-auto mt-4 h-1 w-16 rounded bg-sky-500 sm:w-20"></div>
-          <p className="mx-auto mt-6 max-w-5xl text-base leading-7 text-gray-600 sm:text-lg sm:leading-8 md:text-lg">Menjadi perusahaan yang terdepan, kompeten , terpercaya, dan memiliki integritas 
+          <p className="mx-auto mt-6 max-w-5xl text-base leading-7 text-gray-600 font-jakarta sm:text-lg sm:leading-8 md:text-lg">Menjadi perusahaan yang terdepan, kompeten , terpercaya, dan memiliki integritas 
             yang tinggi di seluruh wilayah Indonesia dalam bidang perencanaan bangunan Gedung secara Holistik.</p>
         </div>
       </section>
@@ -209,7 +209,7 @@ function Homepage() {
             data-aos="fade-down" data-aos-delay="100">
               <LuUsersRound className="mt-2 mx-auto max-w-6xl text-2xl text-blue-500"/>
               <h4 className="mb-6 text-5xl text-center font-bold text-sky-600"></h4>
-              <p className="text-center text-sm leading-6 text-gray-700 sm:text-base"> Mempersiapkan sumber daya manusia yang terdidik, terlatih dan memiliki attitude yang baik.</p>
+              <p className="text-center font-poppins text-sm leading-6 text-gray-700 sm:text-base"> Mempersiapkan sumber daya manusia yang terdidik, terlatih dan memiliki attitude yang baik.</p>
             
             </div>
 
@@ -217,7 +217,7 @@ function Homepage() {
             data-aos="fade-down" data-aos-delay="200">
               <LuChartColumnIncreasing className="mx-auto mt-2 text-3xl text-blue-500"/>
               <h4 className="mb-6 text-5xl text-center font-bold text-sky-600"></h4>
-              <p className="text-center text-sm leading-6 text-gray-700 sm:text-base"> Menjalankan system management mutu dengan konsisten.</p>
+              <p className="text-center text-sm font-poppins leading-6 text-gray-700 sm:text-base"> Menjalankan system management mutu dengan konsisten.</p>
             
           </div>
 
@@ -225,7 +225,7 @@ function Homepage() {
           data-aos="fade-down" data-aos-delay="250">
               <FaGavel className="mx-auto mt-2 text-3xl text-blue-500"/>
               <h4 className="mb-6 text-5xl text-center font-bold text-sky-600"></h4>
-              <p className="text-center text-sm leading-6 text-gray-700 sm:text-base"> Kepatuhan terhadap regulasi pemerintah dan profesionalisme.</p>
+              <p className="text-center text-sm font-poppins leading-6 text-gray-700 sm:text-base"> Kepatuhan terhadap regulasi pemerintah dan profesionalisme.</p>
             
           </div>
 
@@ -233,7 +233,7 @@ function Homepage() {
           data-aos="fade-down" data-aos-delay="300">
               <LuClock className="mx-auto mt-2 text-3xl text-blue-500"/>
               <h4 className="mb-6 text-5xl text-center font-bold text-sky-600"></h4>
-              <p className="text-center text-sm leading-6 text-gray-700 sm:text-base"> Memberikan pelayanan prima dengan kepuasan di atas expektasi pelanggan dan tepat waktu.</p>
+              <p className="text-center text-sm font-poppins leading-6 text-gray-700 sm:text-base"> Memberikan pelayanan prima dengan kepuasan di atas expektasi pelanggan dan tepat waktu.</p>
             
           </div>
           
@@ -304,7 +304,7 @@ function Homepage() {
                 </h3>
 
                 {/* Deskripsi */}
-                <p className="mb-5 flex-1 text-sm leading-6 text-cyan-50">
+                <p className="mb-5 flex-1 font-opensans text-sm leading-6 text-cyan-50">
                   {service.description}
                 </p>
 
@@ -399,12 +399,12 @@ function Homepage() {
                 <div className="z-10 h-[18px] w-[18px] shrink-0 rounded-full bg-black"></div>
 
                 {/* Judul */}
-                <h3 className="mt-3 min-h-[52px] text-base font-bold leading-6 text-[#172b50] xl:text-xl">
+                <h3 className="mt-3 min-h-[52px] font-jakarta text-base font-bold leading-6 text-[#172b50] xl:text-xl">
                   {step.title}
                 </h3>
 
                 {/* deskripsi */}
-                <p className="mt-3 text-sm leading-[23px] text-[#24395d]">
+                <p className="mt-3 font-opensans text-sm leading-[23px] text-[#24395d]">
                   {step.description}
                 </p>
               </div>
@@ -512,8 +512,8 @@ function Homepage() {
                 <FaMapMarkerAlt className="mt-1 shrink-0 text-xl text-white sm:mt-2 sm:text-2xl"/>
 
                 <div className="min-w-0">
-                  <h3 className="text-2xl font-bold text-white sm:text-3xl md:text-4xl">Alamat: </h3>
-                  <p className="mt-3 text-sm leading-6 text-gray-200 sm:mt-4 sm:text-base sm:leading-7 md:text-lg md:leading-8">
+                  <h3 className="text-2xl font-bold font-poppins text-white sm:text-3xl md:text-4xl">Alamat: </h3>
+                  <p className="mt-3 text-sm leading-6 text-gray-200 font-jakarta sm:mt-4 sm:text-base sm:leading-7 md:text-lg md:leading-8">
                     Cilegon Business Square Block B.19,
                   Kedaleman, Cibeber,
                   Kota Cilegon,
@@ -527,8 +527,8 @@ function Homepage() {
                 <FaPhoneAlt className="mt-1 shrink-0 text-xl text-white sm:mt-2 sm:text-2xl"/>
 
                 <div className="min-w-0">
-                  <h3 className="text-2xl font-bold text-white sm:text-3xl md:text-4xl">Hubungi No:</h3>
-                  <p className="mt-3 text-sm text-gray-200 sm:mt-4 sm:text-base md:text-lg">0254-7877039</p>
+                  <h3 className="text-2xl font-bold font-poppins text-white sm:text-3xl md:text-4xl">Hubungi No:</h3>
+                  <p className="mt-3 text-sm text-gray-200 font-jakarta sm:mt-4 sm:text-base md:text-lg">0254-7877039</p>
 
                 </div>
               </div>
@@ -538,8 +538,8 @@ function Homepage() {
                 <FaRegClock className="mt-1 shrink-0 text-xl text-white sm:mt-2 sm:text-2xl"/>
 
                 <div className="min-w-0">
-                  <h3 className="text-2xl font-bold text-white sm:text-3xl md:text-4xl">Jam Kerja:</h3>
-                  <p className="mt-3 text-sm text-gray-200 sm:mt-4 sm:text-base md:text-lg">Senin - Jumat : 8.00 - 17.00</p>
+                  <h3 className="text-2xl font-bold font-poppins text-white sm:text-3xl md:text-4xl">Jam Kerja:</h3>
+                  <p className="mt-3 text-sm text-gray-200 font-jakarta sm:mt-4 sm:text-base md:text-lg">Senin - Jumat : 8.00 - 17.00</p>
                 </div>
               </div>
 
@@ -548,10 +548,10 @@ function Homepage() {
                 <FaEnvelope className="mt-1 shrink-0 text-xl text-white sm:mt-2 sm:text-2xl"/>
 
                 <div className="min-w-0">
-                  <h3 className="text-2xl font-bold text-white sm:text-3xl md:text-4xl">
+                  <h3 className="text-2xl font-bold font-poppins text-white sm:text-3xl md:text-4xl">
                     Email Kami:
                   </h3>
-                  <p className="mt-3 break-words text-sm text-gray-200 sm:mt-4 sm:text-base md:text-lg">intiprimapconsulindo@gmail.com</p>
+                  <p className="mt-3 break-words text-sm text-gray-200 font-jakarta sm:mt-4 sm:text-base md:text-lg">intiprimapconsulindo@gmail.com</p>
                 </div>
               </div>
               

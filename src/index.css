@@ -30,3 +30,34 @@ body {
     min-height: 100%;
     overflow-x: clip;
 }
+
+/* Default Font */
+body {
+  font-family: 'DM Sans', sans-serif;
+}
+
+/* Heading */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Custom Font Classes */
+.font-jakarta {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.font-dm {
+  font-family: 'DM Sans', sans-serif;
+}
+
+.font-poppins {
+  font-family: 'Poppins', sans-serif;
+}
+
+.font-opensans {
+  font-family: 'Open Sans', sans-serif;
+}
+
+.font-jost {
+  font-family: 'Jost', sans-serif;
+}
