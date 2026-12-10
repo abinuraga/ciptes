@@ -72,7 +72,7 @@ function Homepage() {
         {/* overlay */}
         <div className="absolute inset-0 z-0 bg-blue-950/65"></div>
         
-        <h1 className="relative z-10 max-w-auto leading-11 text-center text-5xl font-jakarta font-bold text-green-300 sm:text-sm md:text-4xl">
+        <h1 className="relative z-10 max-w-5xl px-2 text-2xl sm:text-3xl md:text-4xl lg:text-5xl leading-tight tracking-tight text-center font-jakarta font-bold text-green-300">
           MEMBANGUN KEPASTIAN MEWUJUDKAN PEMBANGUNAN BERKUALITAS
         </h1> 
         
@@ -250,9 +250,13 @@ function Homepage() {
           {/* Heading */}
           <div className="mb-14 text-center" data-aos="fade-down" data-aos-delay="100">
 
-          <span className="inline-block rounded-full bg-blue-600 px-5 py-2 text-sm font-semibold text-white">
+          <div  className="mx-auto w-full max-w-7xl text-center" data-aos="fade-up" data-aos-delay="200">
+          <h2 className="text-3xl font-bold text-gray-900 sm:text-3xl md:text-4xl">
             LAYANAN KAMI
-          </span>
+          </h2>
+          <div className="mx-auto mt-4 h-1 w-20 rounded bg-blue-500"></div>
+           
+        </div>
 
           
         </div>
@@ -335,13 +339,15 @@ function Homepage() {
         {/*header*/}
         <div className="mb-14 text-center" data-aos="fade-down" data-aos-delay="100">
 
-          <span className="inline-block rounded-full bg-blue-600 px-5 py-2 text-sm font-semibold text-white">
-            Proses kami
-          </span>
-
-          <h2 className="mt-5 text-2xl font-bold text-[#17b50] sm:text-3xl md:text-4xl">
-            Alur Proses Konsultasi
+         <div  className="mx-auto w-full max-w-7xl text-center" data-aos="fade-up" data-aos-delay="200">
+          <h2 className="text-3xl font-bold text-gray-900 sm:text-3xl md:text-4xl">
+            PROSES KONSULTASI
           </h2>
+          <div className="mx-auto mt-4 h-1 w-20 rounded bg-blue-500"></div>
+           
+        </div>
+
+          
 
           <p className="mt-4 text-sm leading-7 text-[#24395d] sm:text-base md:text-lg">
             Langkah-langkah proses kerja konsultasi kami

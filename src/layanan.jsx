@@ -65,12 +65,12 @@ function Layanan() {
                 </p>
 
                  <h2 className="max-w-xl text-4xl font-normal leading-tight tracking-tight text-neutral-900 sm:text-5xl lg:text-6xl">
-                    Konsultan Pengurusan Bangunan.
+                    Konsultan Perizinan Bangunan.
                   </h2>
 
                   <div className="mt-10 max-w-md self-end">
 
-                    <p className="text-sm leading-7 text-slate-600 sm:text-base">
+                    <p className="text-sm leading-7 font-jakarta text-slate-600 sm:text-base">
                       Kami menyediakan layanan konsultasi dan pendampingan pengurusan Persetujuan Bangunan Gedung (PBG) 
                       dan Sertifikat Laik Fungsi (SLF) untuk membantu pemilik bangunan maupun pelaku usaha dalam memenuhi persyaratan teknis
                       dan administratif sesuai dengan ketentuan peraturan yang berlaku. 
@@ -118,7 +118,7 @@ function Layanan() {
 
             <div className="mt-10 max-w-md self-end">
 
-              <p clasName="text-sm leading-7 text-gray-700 sm:text-base">
+              <p className="text-sm leading-7 font-jakarta text-gray-700 sm:text-base">
                 Menyediakan layanan konsultasi dan perencanaan bangunan gedung dengan cakupan yang luas, 
                 terintegrasi, dan inklusif, sesuai dengan kebutuhan serta karakteristik setiap proyek. Proses perencanaan dilakukan secara terstruktur 
                 dengan mempertimbangkan aspek fungsi bangunan, estetika, kenyamanan, keamanan, dan efisiensi pemanfaatan ruang.
@@ -144,7 +144,7 @@ function Layanan() {
 
                   <div className="mt-10 max-w-md self-end">
 
-                    <p className="text-sm leading-7 text-slate-600 sm:text-base">
+                    <p className="text-sm leading-7 font-jakarta text-slate-600 sm:text-base">
                       Menyediakan layanan konsultasi lingkungan dan penyusunan dokumen Analisis Mengenai Dampak Lingkungan (AMDAL) 
                       untuk membantu mengidentifikasi, mengevaluasi, serta mengelola potensi dampak yang ditimbulkan 
                       dari suatu rencana usaha atau kegiatan terhadap lingkungan hidup.
@@ -191,7 +191,7 @@ function Layanan() {
 
             <div className="mt-10 max-w-md self-end">
 
-              <p clasName="text-sm leading-7 text-gray-700 sm:text-base">
+              <p className="text-sm leading-7 font-jakarta text-gray-700 sm:text-base">
                 Menyediakan layanan konsultasi dan pengurusan perizinan lingkungan untuk membantu perusahaan maupun pelaku usaha 
                 dalam memenuhi persyaratan lingkungan sesuai dengan jenis, skala, dan karakteristik kegiatan yang dijalankan.
               </p>
