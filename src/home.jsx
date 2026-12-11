@@ -15,6 +15,7 @@ import icon1 from "./img/icon_gedung.png";
 import icon2 from "./img/pbg_icon.png";
 import icon3 from "./img/sertif_icon.png";
 import icon4 from "./img/arsi_icon.png";
+import icon5 from "./img/house.png";
 
 import "react-photo-view/dist/react-photo-view.css"
 
@@ -126,7 +127,7 @@ function Homepage() {
               <h3 className="mb-4 text-lg font-bold leading-snug text-black sm:text-xl md:mb-6 md:text-2xl">
                 <span></span> Konsultan Perencana Bangunan Gedung
               </h3>
-              <ul className="list-inside list-disc space-y-2 text-sm leading-6 text-gray-800 sm:text-base">
+              <ul className="list-inside list-disc space-y-2 font-jakarta text-sm leading-6 text-gray-800 sm:text-base">
                 <li>Industri</li>
                 <li>Hunian</li>
                 <li>Komersial</li>
@@ -140,7 +141,7 @@ function Homepage() {
               <h3 className="mb-4 text-lg font-bold leading-snug text-black sm:text-xl md:mb-6 md:text-2xl">
                 <span></span> Konsultan Pengkaji Teknis
               </h3>
-              <ul className="list-inside list-disc space-y-2 text-sm leading-6 text-gray-800 sm:text-base">
+              <ul className="list-inside list-disc space-y-2 font-jakarta text-sm leading-6 text-gray-800 sm:text-base">
                 <li>Pemanfaatan Ruang (PKKPR)</li>
                 <li>Perizinan Lingkungan (AMDAL, UKL/UPL)</li>
                 <li>Persetujuan Bangunan Gedung (PBG)</li>
@@ -155,7 +156,7 @@ function Homepage() {
               <h3 className="mb-4 text-lg font-bold leading-snug text-black sm:text-xl md:mb-6 md:text-2xl">
                 <span></span> Lembaga Inspeksi Teknis (LIT)
               </h3>
-              <ul className="list-inside list-disc space-y-2 text-sm leading-6 text-gray-800 sm:text-base">
+              <ul className="list-inside list-disc space-y-2 font-jakarta text-sm leading-6 text-gray-800 sm:text-base">
                 <li>Pembangkit Listrik Tenaga Diesel (500KW)</li>
                 <li>IPTL/Tegangan Menengah (20KV)</li>
                 
@@ -288,6 +289,12 @@ function Homepage() {
                 title: "ARSITEK",
                 description: "Bertanggung jawab dalam merancang dan mengembangkan konsep desain arsitektur sesuai dengan kebutuhan dan karakteristik proyek.",
               },
+
+              {
+                image: icon5,
+                title: "PROPERTI RESIDENTIAL",
+                description: "Membantu mewujudkan pengembangan properti hunian yang terencana dan sesuai regulasi melalui layanan konsultasi teknis dan perizinan bangunan.",
+              }
             ].map((service, index) => (
               <div key={index}
               className="flex h-full flex-col items-center rounded-md bg-green-700 px-5 py-6 text-center shadow-md transition

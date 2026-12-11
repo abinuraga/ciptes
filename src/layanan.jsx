@@ -7,8 +7,9 @@ import { HashLink } from "react-router-hash-link";
 
 import bg1 from "./img/mekanik.jpg";
 import bg2 from "./img/perencanaan.jpg";
-import bg3 from "./img/konstruk.jpg";
+import bg3 from "./img/arsitek.jpg";
 import bg4 from "./img/gedung_lingkungan.jpg";
+import bg5 from "./img/interior rumah.jpg";
 import ScrollTop from "./component/scrolltop";
 
 function Layanan() {
@@ -61,11 +62,11 @@ function Layanan() {
               data-aos-delay="100">
 
                 <p className="mb-8 text-xs tracking-[0.2em] text-slate-600">
-                  01 / LAYANAN KAMI
+                  01 / KONSULTAN PERIZINAN
                 </p>
 
                  <h2 className="max-w-xl text-4xl font-normal leading-tight tracking-tight text-neutral-900 sm:text-5xl lg:text-6xl">
-                    Konsultan Perizinan Bangunan.
+                    Konsultan Perizinan Bangunan
                   </h2>
 
                   <div className="mt-10 max-w-md self-end">
@@ -186,7 +187,7 @@ function Layanan() {
               <p className="mb-8 text-xs tracking-[0.2em] text-slate-600">04 / PERIZINAN LINGKUNGAN</p>
 
               <h2 className="max-w-xl text-4xl font-normal leading-tight tracking-tight text-neutral-900 sm:text-5xl lg:text-6xl">
-                 PERIZINAN LINGKUNGAN
+                 Perizinan Lingkungan
               </h2>
 
             <div className="mt-10 max-w-md self-end">
@@ -198,6 +199,44 @@ function Layanan() {
             </div>
             </div>
             
+            </div>
+
+            {/*layanan 5 text kiri, gambar kanan*/}
+            <div className="grid grid-cols-1 overflow-hidden bg-white lg:grid-cols-2">
+
+              <div className="flex flex-col justify-center px-7 py-12 sm:px-12 lg:px-16 xl:px-20" data-aos="fade-down"
+              data-aos-delay="100">
+
+                <p className="mb-8 text-xs tracking-[0.2em] text-slate-600">
+                  05 / RESIDENTIAl PROPERTY
+                </p>
+
+                 <h2 className="max-w-xl text-4xl font-normal leading-tight tracking-tight text-neutral-900 sm:text-5xl lg:text-6xl">
+                    Konsultasi Residential Properti
+                  </h2>
+
+                  <div className="mt-10 max-w-md self-end">
+
+                    <p className="text-sm leading-7 font-jakarta text-slate-600 sm:text-base">
+                      Menyediakan layanan konsultasi dan pendampingan perizinan bangunan untuk berbagai jenis properti perumahan, mulai dari rumah tinggal, perumahan tapak, hingga pengembangan kawasan hunian.
+                      Membantu pemilik properti dan pengembang dalam memenuhi persyaratan administrasi, teknis, serta regulasi bangunan melalui proses pengurusan 
+                      Persetujuan Bangunan Gedung (PBG) dan Sertifikat Laik Fungsi (SLF).
+                    </p>
+                  </div>
+              </div>
+
+              {/*kolom kanan, gambar */}
+              <div className="relative min-h-[300px] overflow-hidden sm:min-h-[400px] lg:min-h-[600px]">
+                <img 
+                src={bg5}
+                alt="pelayanan konsultan 1"
+                className="absolute inset-0 h-full object-cover object-center"/>
+
+                <div className="absolute inset-0 bg-black/5"></div>
+
+                <p className="absolute bottom-6 left-6 text-[10px] font-medium tracking-wider text-white
+                drop-shadow-md sm:left-10">RESIDENTIAL PROPERTY</p>
+              </div>
             </div>
 
             

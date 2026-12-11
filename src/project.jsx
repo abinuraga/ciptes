@@ -27,6 +27,7 @@ import arc1_2 from "./img/untara2.png";
 import arc2 from "./img/PT National Label.png";
 import arc2_2 from "./img/PT National Label3.png";
 import bg1 from "./img/gedung_lingkungan.jpg";
+import rmh1 from "./img/interior2.jpeg";
 import Navbar from "./component/Navbar";
 import { PhotoProvider, PhotoView } from "react-photo-view";
 import "react-photo-view/dist/react-photo-view.css";
@@ -105,6 +106,14 @@ const project = [
     image: arc2,
     gallery: [arc2, arc2_2],
   },
+
+  {
+    id: 13,
+    category: "Properti",
+    title: "Perumahan",
+    image: rmh1,
+    gallery: [rmh1, ],
+  }
   
 ];
 const categories = [
@@ -112,6 +121,7 @@ const categories = [
   "SLF",
   "PBG",
   "DESAIN",
+  "Properti",
   
 ];
 
@@ -207,7 +217,7 @@ function Project() {
           <h2 className="mt-14 text-5xl font-bold text-green-500">
             
           </h2>
-          <p className="mt-6 text-lg text-gray-600 sm:px-4 sm:text-lg sm:leading-8">PT. Consulindo Inti Prima telah berpengalaman dalam mendampingi berbagai proyek konsultasi dan pengurusan 
+          <p className="mt-6 text-lg font-jakarta text-gray-600 sm:px-4 sm:text-lg sm:leading-8">PT. Consulindo Inti Prima telah berpengalaman dalam mendampingi berbagai proyek konsultasi dan pengurusan 
             perizinan bangunan gedung. Setiap proyek kami tangani dengan mengutamakan ketelitian, profesionalisme, serta kesesuaian terhadap standar 
             teknis dan regulasi yang berlaku. Melalui komitmen, kolaborasi, dan proses kerja yang terarah, kami senantiasa berupaya menghadirkan solusi 
             perizinan yang efektif, tepat, dan terpercaya. Setiap proyek yang kami kerjakan merupakan wujud dedikasi dalam memberikan pelayanan berkualitas 
