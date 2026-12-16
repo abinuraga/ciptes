@@ -482,6 +482,144 @@ function Homepage() {
             ))}
           </div>
         </div>
+
+        {/*header*/}
+        <div className="mb-14 text-center mt-24" data-aos="fade-down" data-aos-delay="100">
+
+         <div  className="mx-auto w-full max-w-7xl text-center" data-aos="fade-up" data-aos-delay="200">
+          
+          <div className="mx-auto mt-4 h-1 w-20 rounded bg-blue-500"></div>
+           
+        </div>
+
+          
+
+          <p className="mt-4 text-sm leading-7 text-[#24395d] sm:text-base md:text-lg">
+            Langkah-langkah proses konsultasi Properti
+          </p>
+        </div>
+          {/*Timeline Desktop*/}
+        <div className="relative hidden lg:block">
+
+          {/* Garis timeline */}
+          <div className="absolute left-[6%] right-[6%] top-[9px] h-[2px] bg-gray-300"></div>
+
+          {/* panah kiri */}
+          <FaArrowLeft className="absolute -left-1 -top-[3px] text-xl text-gray-700"/>
+          {/* panah kanan */}
+          <FaArrowRight className="absolute -left-1 -top-[3px] text-xl text-gray-700"/>
+          {/* timeline konten */}
+          <div className="relative grid grid-cols-6 gap-4">
+            {[
+              {
+                title: "Konsultasi Awal",
+                description: "Hubungi kami untuk konsultasi dan analisa kebutuhan perizinan",
+              },
+
+              {
+                title: "Perhitungan Volume Pekerjaan",
+                description: "Menghitung kuantitas setiap item pekerjaan konstruksi berdasarkan gambar perencanaan",
+              },
+
+              {
+                title: "Analisis Harga Satuan Pekerjaan",
+                description: "Menentukan estimasi biaya berdasarkan kebutuhan material, tenaga kerja, peralatan, serta kondisi dan lokasi proyek",
+              },
+
+              {
+                title: "Penyusunan Rencana Anggaran Biaya",
+                description: "Mengintegrasikan hasil perhitungan volume dan analisis harga satuan kedalam dokumen RAB yang terstruktur",
+              },
+
+              {
+                title: "Evaluasi dan Verifikasi",
+                description: "Melakukan pemeriksaan ulang untuk meminimalisasikan kesalahan dan memastikan kelengkapan anggaran",
+              },
+
+              {
+                title: "Finalisasi dan Penyerahan Dokumen",
+                description: "Menyelesaikan dokumen RAB beserta rincian perhitungan dan rekapitulasi anggaran sebagai acuan perencanaan biaya pembangunan",
+              },
+            ].map((step, index) => (
+              <div
+              key={index}
+              className="flex flex-col items-center text-center" data-aos="faded down" data-aos-delay={100 + index * 100}>
+
+                {/* titik timeline */}
+                <div className="z-10 h-[18px] w-[18px] shrink-0 rounded-full bg-black"></div>
+
+                {/* Judul */}
+                <h3 className="mt-3 min-h-[52px] font-jakarta text-base font-bold leading-6 text-[#172b50] xl:text-xl">
+                  {step.title}
+                </h3>
+
+                {/* deskripsi */}
+                <p className="mt-3 font-opensans text-sm leading-[23px] text-[#24395d]">
+                  {step.description}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        {/* timeline mobile dan tablet */}
+        <div className="relative lg:hidden">
+
+          {/* garis vertikal */}
+          <div className="absolute bottom-5 left-[9px] top-2 w-[2px] bg-gray-300"></div>
+
+          <div className="space-y-9">
+            {[
+              {
+                title: "Konsultasi Awal",
+                description: "Hubungi kami untuk konsultasi dan analisa kebutuhan perizinan",
+              },
+
+              {
+                title: "Perhitungan Volume Pekerjaan",
+                description: "Menghitung kuantitas setiap item pekerjaan konstruksi berdasarkan gambar perencanaan",
+              },
+
+              {
+                title: "Analisis Harga Satuan Pekerjaan",
+                description: "Menentukan estimasi biaya berdasarkan kebutuhan material, tenaga kerja, peralatan, serta kondisi dan lokasi proyek",
+              },
+
+              {
+                title: "Penyusunan Rencana Anggaran Biaya",
+                description: "Mengintegrasikan hasil perhitungan volume dan analisis harga satuan kedalam dokumen RAB yang terstruktur",
+              },
+
+              {
+                title: "Evaluasi dan Verifikasi",
+                description: "Melakukan pemeriksaan ulang untuk meminimalisasikan kesalahan dan memastikan kelengkapan anggaran",
+              },
+
+              {
+                title: "Finalisasi dan Penyerahan Dokumen",
+                description: "Menyelesaikan dokumen RAB beserta rincian perhitungan dan rekapitulasi anggaran sebagai acuan perencanaan biaya pembangunan",
+              },
+            ].map ((step, index) => (
+              <div
+              key={index}
+              className="relative flex gap-6" data-aos="fade-down" data-aos-delay={100 + index * 100}>
+                {/* titik */}
+                <div className="relative z-10 mt-1 h-5 w-5 shrink-0 rounded-full border-4 border-white bg-black shadow-sm"></div>
+
+                {/* konten */}
+                <div className="pb-1">
+                  <h3 className="text-lg font-bold text-[#172b50]">
+                    {step.title}
+                  </h3>
+                  <p className="mt-2 text-sm leading-6 text-[#24395d]">
+                    {step.description}
+                  </p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+
       </section>
 
       
