@@ -4,7 +4,7 @@ import AOS from "aos";
 import 'aos/dist/aos';
 import bgImage from "./img/bg-8.webp"
 import bgImage2 from "./img/bg-7.jpg"
-import {FaMapMarkerAlt, FaPhoneAlt, FaEnvelope, FaGavel, FaArrowUp, FaArrowLeft, FaArrowRight, FaRegClock,} from "react-icons/fa";
+import {FaMapMarkerAlt, FaPhoneAlt, FaEnvelope, FaGavel, FaArrowUp, FaArrowLeft, FaArrowRight, FaRegClock, FaWhatsapp, } from "react-icons/fa";
 import {LuUsersRound, LuChartColumnIncreasing, LuClock } from "react-icons/lu";
 import Navbar from "./component/Navbar";
 import Logocaraousel from "./component/caraousel";
@@ -681,6 +681,26 @@ function Homepage() {
                   <h3 className="text-2xl font-bold font-poppins text-white sm:text-3xl md:text-4xl">Hubungi No:</h3>
                   <p className="mt-3 text-sm text-gray-200 font-jakarta sm:mt-4 sm:text-base md:text-lg">0254-7877039</p>
 
+                </div>
+              </div>
+
+              {/* Whatsapp */}
+              <div className="flex items-start gap-3 sm:gap-5" data-aos="fade-down" data-aos-delay="200">
+                
+                <FaWhatsapp className="mt-1 shrink-0 text-xl text-green-400 sm:mt-2 sm:text-2xl"/>
+
+                <div className="min-w-0">
+                  <h3 className="text-2xl font-bold font-poppins text-white sm:text-3xl md:text-4xl">
+                    Whatsapp:
+                  </h3>
+
+                  <a
+                  href="https://wa.me/6281234567890"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-3 inline-block text-sm text-gray-200 font-jakarta transition-colors hover;text-green-400 sm:mt-4 sm:text-base md:text-lg">
+                    0812-3456-7890
+                  </a>
                 </div>
               </div>
 
